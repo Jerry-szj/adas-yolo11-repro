@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE files
+.idea/
+.vscode/
+
+# Runtime outputs
+runs/
+logs/
+
+# Demo videos are large. Use Git LFS or an external download link if you want to publish them.
+data/*.mp4
+data/*.avi
+data/*.mov
+!data/.gitkeep
+
+# Keep model weights only if they are small enough for GitHub.
+# Files larger than 100 MB should use Git LFS.
+models/*.onnx
+models/*.engine
