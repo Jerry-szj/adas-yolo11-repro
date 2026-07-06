@@ -2,6 +2,9 @@
 
 这是一个基于 Ultralytics YOLO11 的 ADAS 前向碰撞预警演示项目。程序会读取行车视频，检测前方车辆和车道区域，并基于目标框高度变化估计 TTC（Time To Collision）。
 
+<img width="1280" height="729" alt="image" src="https://github.com/user-attachments/assets/62798b2b-3547-4ad0-a087-d6928b90145d" />
+
+
 完整中文部署教程见：[`docs/SETUP_CN.md`](docs/SETUP_CN.md)
 
 ## Project Structure
